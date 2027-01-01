@@ -1,0 +1,16 @@
+variable,level,K. pneumoniae,K. quasipneumoniae,K. variicola,Total
+Host,Animal,6,0,1,7
+Host,Environment,3,1,0,4
+Host,Human,68,10,14,92
+Isolation source,Blood,3,1,14,18
+Isolation source,Environmental,3,1,0,4
+Isolation source,Gut/rectal/faecal,8,1,1,10
+Isolation source,Milk,4,0,0,4
+Isolation source,Not reported,4,1,0,5
+Isolation source,Other,1,0,0,1
+Isolation source,Pus/wound,11,3,0,14
+Isolation source,Respiratory,6,1,0,7
+Isolation source,Urine,37,3,0,40
+Collection period,2016-2018,19,9,15,43
+Collection period,2019-2021,39,2,0,41
+Collection period,2022-2024,19,0,0,19

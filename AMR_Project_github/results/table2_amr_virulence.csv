@@ -1,0 +1,10 @@
+Characteristic,K. pneumoniae,K. quasipneumoniae,K. variicola,All KpSC
+Genomes (n),77,11,15,103
+ESBL gene,43 (55.8%),7 (63.6%),12 (80.0%),62 (60.2%)
+Carbapenemase gene,29 (37.7%),3 (27.3%),4 (26.7%),36 (35.0%)
+ESBL + carbapenemase,23 (29.9%),2 (18.2%),4 (26.7%),29 (28.2%)
+Genotypic MDR (>=3 classes),58 (75.3%),8 (72.7%),13 (86.7%),79 (76.7%)
+Yersiniabactin,29 (37.7%),0 (0.0%),0 (0.0%),29 (28.2%)
+Aerobactin,7 (9.1%),0 (0.0%),0 (0.0%),7 (6.8%)
+Virulence score >=3,7 (9.1%),0 (0.0%),0 (0.0%),7 (6.8%)
+MDR + aerobactin,3 (3.9%),0 (0.0%),0 (0.0%),3 (2.9%)

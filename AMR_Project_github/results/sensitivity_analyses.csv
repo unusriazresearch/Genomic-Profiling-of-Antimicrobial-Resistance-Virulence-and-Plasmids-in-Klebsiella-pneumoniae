@@ -1,0 +1,7 @@
+set,n,mdr,carb,esbl
+All,103,76.7,35,60.2
+Excl. PRJNA659108,60,83.3,38.3,63.3
+PRJNA659108 only,43,67.4,30.2,55.8
+Excl. low-quality assemblies,95,74.7,32.6,58.9
+Excl. ST771 cluster,89,74.2,36,56.2
+ST771 cluster only,14,92.9,28.6,85.7
