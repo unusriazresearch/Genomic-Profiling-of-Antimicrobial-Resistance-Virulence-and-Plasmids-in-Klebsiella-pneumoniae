@@ -4,7 +4,7 @@ Genomic characterisation of antimicrobial resistance, virulence and plasmid cont
 
 Code and derived data for: "Genomic characterisation of antimicrobial resistance,
 virulence and plasmid content in Klebsiella pneumoniae species complex isolates
-from Bangladesh" [citation/DOI].
+from Bangladesh" [DOI:10.5281/zenodo.25859108].
 
 ## Data
 103 public genomes from BV-BRC; IDs, assembly accessions and per-genome results
